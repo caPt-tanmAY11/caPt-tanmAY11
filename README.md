@@ -181,12 +181,6 @@
 ###
 
 <p align="center">
-  <img src="assets/github_bottom_banner.png" alt="Banner" width="100%">
-</p>
-
-###
-
-<p align="center">
   <img src="assets/footer-img (1).png" alt="Banner" width="100%">
 </p>
 
